@@ -1,0 +1,7 @@
+{
+  "name": "NexGen Studio",
+  "description": "A resilient image generation dashboard demonstrating the ApiManager pattern with Google's Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
